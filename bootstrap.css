@@ -1,0 +1,12 @@
+.meu-botao {
+    background-color: blue;
+    padding: 11px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+.meu-botao:hover {
+    color: white;
+    background-color: blue;
+}

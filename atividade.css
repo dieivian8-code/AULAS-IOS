@@ -1,0 +1,55 @@
+.container { background-color: rgb(8, 5, 42);
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(4, 1fr);
+    height: 100vh;
+    
+}
+
+.car1 {
+    background-color: rgb(9, 9, 87);
+     grid-row-start:1 ;
+    grid-row-end: 1;
+    grid-column-start:6 ;
+    grid-column-end: 1;
+}
+
+.car2 {
+    background-color: #2a2c90;
+    grid-row-start: ;
+    grid-row-end: ;
+    grid-column-start:;
+    grid-column-end: 
+}
+
+.car3 {
+    background-color: #127bcb;
+     grid-row-start: ;
+    grid-row-end:;
+    grid-column-start: ;
+    grid-column-end: ;
+}
+
+.car4 {
+    background-color: rgb(24, 21, 89);
+    grid-row-start: ;
+    grid-row-end: ;
+    grid-column-start:;
+    grid-column-end: ;
+}
+
+.car5 {
+    background-color: #0a2197;
+    grid-row-start: ;
+    grid-row-end: ;
+    grid-column-start: ;
+    grid-column-end: 
+}
+
+.car6 {
+    background-color: #1e0881;
+    grid-row-start: ;
+    grid-row-end: ;
+    grid-column-start: ;
+    grid-column-end: ;
+}

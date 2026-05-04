@@ -1,0 +1,44 @@
+.container {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    grid-template-areas:
+        'header header header header header header'
+        'nav nav main main main main'
+        'nav nav main main main main'
+        'article article article article prop prop'
+        'article article article article prop prop'
+        'footer footer footer footer footer footer'
+    ;
+}
+
+.as1 {
+    background-color: #086000;
+    grid-area: header;
+}
+
+.as2 {
+    background-color: #49ad75;
+    grid-area: nav;
+}
+
+.as3 {
+    background-color: #480909;
+    grid-area: main;
+}
+
+.as4 {
+    background-color: teal;
+    grid-area: article;
+}
+
+.as5 {
+    background-color: #d07802;
+    grid-area: prop;
+}
+
+.as6 {
+    background-color: #c0950c;
+    grid-area: footer;
+}
